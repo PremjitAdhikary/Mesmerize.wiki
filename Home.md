@@ -1,0 +1,9 @@
+# Welcome to the Mesmerize wiki!
+
+A catch all for everything I guess.
+
+## Ideas to implement in future sections
+1. Fractal Hands: Like the one in Dr Strange.
+2. Rorschach: Inspired from Watchmen.
+3. Dafter Better Midi Coder: To learn sound. This will be way into the future.
+4. Add sierpinski pentagon.
