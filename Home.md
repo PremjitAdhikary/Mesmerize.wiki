@@ -9,4 +9,5 @@ A catch all for everything I guess.
 4. ~~Add sierpinski pentagon.~~
 5. The MCU.
 6. Add Tree space colonization.
-7. Add Pendulum Clock
+7. Add Pendulum Clock.
+8. Fractal Trees - Add wind effect!
