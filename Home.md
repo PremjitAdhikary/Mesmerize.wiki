@@ -4,10 +4,13 @@ A catch all for everything I guess.
 
 ## Ideas to implement in future sections
 1. ~~Fractal Hands: Like the one in Dr Strange.~~
-2. Rorschach: Inspired from Watchmen.
+2. ~~Rorschach: Inspired from Watchmen.~~
 3. Dafter Better Midi Coder: To learn sound. This will be way into the future.
 4. ~~Add sierpinski pentagon.~~
 5. ~~The MCU.~~
 6. Add Tree space colonization.
 7. ~~Add Pendulum Clock.~~
 8. Fractal Trees - Add wind effect!
+9. Game of Life.
+10. Effects: ripples on water, fire, cloudy sky, etc
+11. Eljs projects.
