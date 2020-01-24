@@ -11,6 +11,6 @@ A catch all for everything I guess.
 6. Add Tree space colonization.
 7. ~~Add Pendulum Clock.~~
 8. Fractal Trees - Add wind effect!
-9. Game of Life.
+9. ~~Game of Life.~~
 10. Effects: ripples on water, fire, cloudy sky, etc
 11. Eljs projects.
