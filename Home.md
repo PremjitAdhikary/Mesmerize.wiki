@@ -8,7 +8,7 @@ A catch all for everything I guess.
 3. Dafter Better Midi Coder: To learn sound. This will be way into the future.
 4. ~~Add sierpinski pentagon.~~
 5. ~~The MCU.~~
-6. Add Tree space colonization.
+6. ~~Add Tree space colonization.~~
 7. ~~Add Pendulum Clock.~~
 8. Fractal Trees - Add wind effect!
 9. ~~Game of Life.~~
