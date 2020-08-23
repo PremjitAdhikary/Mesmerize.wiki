@@ -14,3 +14,4 @@ A catch all for everything I guess.
 9. ~~Game of Life.~~
 10. Effects: ripples on water, fire, cloudy sky, etc
 11. Eljs projects.
+12. Location based services. QuadTree+Fractals+SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
