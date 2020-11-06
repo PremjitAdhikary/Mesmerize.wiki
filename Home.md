@@ -14,6 +14,8 @@ A catch all for everything I guess.
 9. ~~Game of Life.~~
 10. Effects: ~~ripples on water~~, ~~fire~~, cloudy sky, etc
 11. Eljs projects.
-12. Location based services. QuadTree+Fractals+SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
+12. Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
 13. TRON bike game, have the trailing lights, random walker strategy...
 14. Flame Thrower Tank game, based on Fire Effects.
+15. Path Finding ... A*, Travelling Salesman etc. Later maybe an AI trying to go through tower defense?
+16. Add Merge Sort
