@@ -13,7 +13,7 @@ A catch all for everything I guess.
 8. Fractal Trees - Add wind effect!
 9. ~~Game of Life.~~
 10. Effects: ~~ripples on water~~, ~~fire~~, cloudy sky, etc
-11. Eljs projects.
+11. ~~Eljs projects.~~
 12. Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
 13. TRON bike game, have the trailing lights, random walker strategy...
 14. Flame Thrower Tank game, based on Fire Effects.
