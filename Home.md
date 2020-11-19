@@ -18,4 +18,4 @@ A catch all for everything I guess.
 13. TRON bike game, have the trailing lights, random walker strategy...
 14. Flame Thrower Tank game, based on Fire Effects.
 15. Path Finding ... A*, Travelling Salesman etc. Later maybe an AI trying to go through tower defense?
-16. Add Merge Sort
+16. ~~Add Merge Sort.~~
