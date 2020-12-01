@@ -2,6 +2,7 @@
 
 A catch all for everything I guess.
 
+
 ## Ideas to implement in future sections
 1. ~~Fractal Hands: Like the one in Dr Strange.~~
 2. ~~Rorschach: Inspired from Watchmen.~~
@@ -19,3 +20,8 @@ A catch all for everything I guess.
 14. Flame Thrower Tank game, based on Fire Effects.
 15. Path Finding ... A*, Travelling Salesman etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
+
+
+## External libraries used
+1. [p5.js 0.10.2](https://cdn.jsdelivr.net/npm/p5@0.10.2/lib/p5.js)
+2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js)
