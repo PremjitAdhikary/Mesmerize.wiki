@@ -24,4 +24,4 @@ A catch all for everything I guess.
 
 ## External libraries used
 1. [p5.js 0.10.2](https://cdn.jsdelivr.net/npm/p5@0.10.2/lib/p5.js)
-2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js)
+2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js) in [Electronic Life](https://premjitadhikary.github.io/Mesmerize/electronic-life)
