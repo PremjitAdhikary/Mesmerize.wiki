@@ -18,7 +18,7 @@ A catch all for everything I guess.
 12. Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
 13. TRON bike game, have the trailing lights, random walker strategy...
 14. Flame Thrower Tank game, based on Fire Effects.
-15. Path Finding ... A*, Travelling Salesman etc. Later maybe an AI trying to go through tower defense?
+15. Path Finding ... A*, ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
 
 
