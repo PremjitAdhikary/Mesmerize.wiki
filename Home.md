@@ -6,7 +6,7 @@ A catch all for everything I guess.
 ## Ideas to implement in future sections
 1. ~~Fractal Hands: Like the one in Dr Strange.~~
 2. ~~Rorschach: Inspired from Watchmen.~~
-3. Dafter Better Midi Coder: To learn sound. This will be way into the future.
+3. ~~Dafter Better Midi Coder: To learn sound. This will be way into the future.~~ Done in [Tron Cycle](https://premjitadhikary.github.io/Mesmerize/tron-cycle/)
 4. ~~Add sierpinski pentagon.~~
 5. ~~The MCU.~~
 6. ~~Add Tree space colonization.~~
@@ -25,3 +25,4 @@ A catch all for everything I guess.
 ## External libraries used
 1. [p5.js 0.10.2](https://cdn.jsdelivr.net/npm/p5@0.10.2/lib/p5.js)
 2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js) in [Electronic Life](https://premjitadhikary.github.io/Mesmerize/electronic-life)
+3. [tone.js](https://tonejs.github.io/) in [Tron Cycle](https://premjitadhikary.github.io/Mesmerize/tron-cycle/)
