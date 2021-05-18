@@ -18,13 +18,19 @@ A catch all for everything I guess.
 12. Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
 13. ~~TRON bike game, have the trailing lights, random walker strategy...~~
 14. Flame Thrower Tank game, based on Fire Effects.
-15. Path Finding ... A*, ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
+15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
 17. Diffusion Limited Aggregation and Brownian tree snowflake.
 18. Pure css animation/visualization.
+19. Evolutionary Steering Behaviors. Maybe spaceships travelling across visiting friendly and hostile planets for fuel.
+20. Solar System 3D.
+21. Tree Space Colonization 3D.
+22. Maze Generator + Path Finding ... A*.
+23. Smart Rockets.
 
 
 ## External libraries used
 1. [p5.js 0.10.2](https://cdn.jsdelivr.net/npm/p5@0.10.2/lib/p5.js)
 2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js) in [Electronic Life](https://premjitadhikary.github.io/Mesmerize/electronic-life)
 3. [tone.js](https://tonejs.github.io/) in [Tron Cycle](https://premjitadhikary.github.io/Mesmerize/tron-cycle/)
+4. [p5.EasyCam](https://freshfork.github.io/p5.EasyCam/) in [Lorenz System](https://premjitadhikary.github.io/Mesmerize/lorenz-system/)
