@@ -25,7 +25,7 @@ A catch all for everything I guess.
 19. Evolutionary Steering Behaviors. Maybe spaceships travelling across visiting friendly and hostile planets for fuel.
 20. Solar System 3D.
 21. Tree Space Colonization 3D.
-22. Maze Generator + Path Finding ... A*.
+22. Maze Generator + Path Finding ... A*. Based on [this video](https://www.youtube.com/watch?v=msttfIHHkak).
 23. Smart Rockets.
 
 
