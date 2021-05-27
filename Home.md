@@ -17,16 +17,17 @@ A catch all for everything I guess.
 11. ~~Eljs projects.~~
 12. Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).
 13. ~~TRON bike game, have the trailing lights, random walker strategy...~~
-14. Flame Thrower Tank game, based on Fire Effects.
+14. Flame Thrower Tank game, based on Fire Effects. Based on [Pooyan](https://www.youtube.com/watch?v=HWf_MTNQ3jU)
 15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
 17. Diffusion Limited Aggregation and Brownian tree snowflake.
 18. Pure css animation/visualization.
-19. Evolutionary Steering Behaviors. Maybe spaceships travelling across visiting friendly and hostile planets for fuel.
+19. Evolutionary Steering Behaviors. Maybe spaceships travelling across visiting friendly and hostile planets for fuel. Or asteroids with pure fuel and contaminated fuel.
 20. Solar System 3D.
 21. Tree Space Colonization 3D.
 22. Maze Generator + Path Finding ... A*. Based on [this video](https://www.youtube.com/watch?v=msttfIHHkak).
-23. Smart Rockets.
+23. Smart Rockets. (Bees for hive?)
+24. Flocking Simulation. (with fishes?)
 
 
 ## External libraries used
