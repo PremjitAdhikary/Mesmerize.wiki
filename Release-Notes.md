@@ -1,6 +1,10 @@
 # History of Mesmerize
 
-Dec 29, 2019
+
+***
+
+
+## Dec 29, 2019
 
 ### Segments Added
 
