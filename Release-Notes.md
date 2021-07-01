@@ -4,6 +4,136 @@
 ***
 
 
+## Dec 6, 2020
+
+### Segments Added
+
+* Travelling Salesman Problem (Brute Force, Held Karp, Nearest Neighbor, Repetitive Nearest Neighbor, Cheapest Link, Genetic Algorithm)
+
+***
+
+
+## Nov 19, 2020
+
+### Segments Updated
+
+* Sort Visualization (Added Merge Sort)
+
+
+***
+
+
+## Nov 16, 2020
+
+### Segments Added
+
+* Electronic Life
+
+### Segments Updated
+
+* Creatures (Added Finned One)
+
+***
+
+
+## Oct 18, 2020
+
+### Segments Updated
+
+* Creatures (Added Walker)
+
+***
+
+
+## Oct 16, 2020
+
+### Segments Added
+
+* Special Effects (Added Ripple and Fire Effects)
+
+### Core Updates
+
+* Enhanced _SketchColor_
+
+
+***
+
+
+## Aug 25, 2020
+
+### Core Updates
+
+* Updated _Card_ (made card pic clickable to navigate into segment)
+
+***
+
+
+## Jul 14, 2020
+
+### Segments Updated
+
+* Added Meta for the segments
+
+
+***
+
+
+## Apr 18, 2020
+
+### Segments Added
+
+* Tree Space Colonization
+
+### Core Updates
+
+* Enhanced _SketchColor_
+
+### Bug Fixes
+
+* Minor fixes in Fractal Trees
+
+
+***
+
+
+## Mar 1, 2020
+
+### Segments Added
+
+* Creatures (Added Axis, Glider, Winged One, Slitherin)
+
+### Bug Fixes
+
+* Minor fixes in Fractal Trees and Kinematics
+
+***
+
+
+## Jan 19, 2020
+
+### Segments Added
+
+* Game Of Life
+
+
+***
+
+
+## Jan 15, 2020
+
+### Segments Added
+
+* Kinematics
+* Rorschach
+
+### Core Updates
+
+* p5js updated from 0.9.0 to 0.10.2 (Matrix had to be updated to make it compatible)
+
+
+***
+
+
 ## Dec 29, 2019
 
 ### Segments Added
@@ -14,9 +144,9 @@
 
 * Clock (added Maedas's pendulum)
 
-### Core Updated
+### Core Updates
 
-* Tabbed-Pane added
+* Added _tabbed-pane_ - Enables consolidating and grouping information in a concise manner. Doesn't work on mobiles/pads.
 
 ***
 
@@ -25,11 +155,11 @@
 
 ### Segments Added
 
-1. Simulated Combat - One of my favorites.
+* Simulated Combat - One of my favorites.
 
 ### Bug Fixes
 
-1. Radio-Input was working a bit weird before.
+* Radio-Input was working a bit weird before.
 
 ***
 
@@ -55,9 +185,9 @@
 * Fractal Tree (Added Pythagoran Tree)
 * Sierpinski Fractals (Added Sierpinski N-Gons and Sierpinski N-Flakes)
 
-### Components Added
+### Core Updates
 
-* About Page
+* Added About Page
 
 
 ***
@@ -127,16 +257,17 @@ First Release.
 * Fractal Trees (Added Binary tree, Random tree, trees based on l-system)
 * The Matrix
 
-### Components Added
+### Core Updates
 
-* SketchColor - Common colors and color functions
-* Utilities - Common utilities
-* event-bus - For events between sketch and controls
-* card - For displaying the segments on the Home Page
-* radio-input - customized radio input with the theme
-* range-input - customized range input with the theme
+* Added _SketchColor_ - Common colors and color functions
+* Added _Utilities_ - Common utilities
+* Added _event-bus_ - For events between sketch and controls
+* Added _card_ - For displaying the segments on the Home Page
+* Added _radio-input_ - customized radio input with the theme
+* Added _range-input_ - customized range input with the theme
+* Added _sketch-text_ - Divides text part into Description, Sources and Similar Pages. Similar Pages is programmatically updated based on a recommendation algorithm (a simple one which calculates with respect to tags)
 
-### Hidden
+### Internal
 
 * Demo
 
