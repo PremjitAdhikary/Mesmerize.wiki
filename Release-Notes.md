@@ -1,5 +1,128 @@
 # History of Mesmerize
 
+***
+
+
+## Jun 30, 2021
+
+Major update ... added M-Phone
+
+### Segments Added
+
+* The M-Phone (Basically demonstration of phone)
+* L-Systems Revisited
+* Location Based Services
+
+### Core Updates
+
+* _phone_ - A new awesome controller
+* _code-formatter_ - Formats sample codes for the description (supports sql and js)
+* Published Date added to _card_ and _sketch-text_ (description)
+
+### Bug Fixes
+
+* Fixed a bug in _Electronic Life_ where for fishes were giving birth to worms.
+
+***
+
+
+## May 29, 2021
+
+### Segments Updated
+
+* _Fourier Series_, _More Fractals_, _Sierpinski Fractals_ and _Sort Visualization_ enhanced with tabbed-pane.
+
+### Core Updates
+
+* Recommendation System enhanced to give better results. 
+* _Similar Pages_ updated to show less recommendations by default.
+* _Range-Input_ has new feature to hide the value.
+* p5js updated from 0.10.2 to 1.3.1
+
+### Internal
+
+* Quadtree Visualization
+
+
+***
+
+
+## May 22, 2021
+
+### Segments Updated
+
+* Special Effects (Added Cloud Effects)
+
+### Core Updates
+
+* Added Sort Feature on the Home Page. Can sort by New, Old and Rank.
+* Search enhanced with _latest_ word. Results have the latest segments added/updated.
+
+***
+
+
+## May 16, 2021
+
+### Segments Added
+
+* Mandelbrot Set
+* Lorenz System
+
+### Segments Updated
+
+* Fractal Trees (Added Phyllotaxis)
+* Rose (Enhanced with tabbed-pane)
+
+### Core Updates
+
+* p5js updated from 0.10.2 to 1.3.1
+
+
+***
+
+
+## May 7, 2021
+
+This was more like an expansion to the existing game
+
+### Segments Updated
+
+* Tron Cycle (Added new Game Modes: Phaser Cycle, vs Rinzler; Choice of Control Setting: Top Down, Rider; Player can now Pause/Un-pause the Game by pressing ENTER key, Added Background Music during games; Help page elaborated)
+
+
+***
+
+
+## Mar 31, 2021
+
+Added the first Game on this site
+
+### Segments Added
+
+* Tron Cycle (One of my favorites... Game Modes: vs One, vs Many ... 3 levels of difficulties)
+* Holi Special (One of my daughters favorites)
+
+## Bug Fixes
+
+* Minor fix in _Intelligence Question_
+
+***
+
+
+## Mar 24, 2021
+
+### Segments Added
+
+* Intelligence Question?
+
+### Segments Updated
+
+* Sort Visualization (Added color disk visualizations)
+
+### Internal
+
+* Pigeon Parser
+
 
 ***
 
@@ -27,7 +150,7 @@
 
 ### Segments Added
 
-* Electronic Life
+* Electronic Life (Another one of my favorites)
 
 ### Segments Updated
 
@@ -90,7 +213,7 @@
 
 ### Bug Fixes
 
-* Minor fixes in Fractal Trees
+* Minor fixes in _Fractal Trees_
 
 
 ***
@@ -104,7 +227,7 @@
 
 ### Bug Fixes
 
-* Minor fixes in Fractal Trees and Kinematics
+* Minor fixes in _Fractal Trees_ and _Kinematics_
 
 ***
 
@@ -159,7 +282,7 @@
 
 ### Bug Fixes
 
-* Radio-Input was working a bit weird before.
+* _Radio-Input_ was working a bit weird before.
 
 ***
 
