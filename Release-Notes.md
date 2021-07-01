@@ -2,6 +2,14 @@
 
 ***
 
+## Jul 1, 2021
+
+### Bug Fixes
+
+* Fixed an issue in _phone_ controller where the App-Icons were not loading.
+
+***
+
 
 ## Jun 30, 2021
 
