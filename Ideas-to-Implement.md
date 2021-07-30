@@ -24,3 +24,5 @@
 22. Maze Generator + Path Finding ... A*. Based on [this video](https://www.youtube.com/watch?v=msttfIHHkak).
 23. Smart Rockets. (Bees for hive?)
 24. Flocking Simulation. (with fishes?)
+25. Diwali - fireworks bg ... selectable crackers to burst
+26. Graph db sim
