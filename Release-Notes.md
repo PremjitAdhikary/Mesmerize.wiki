@@ -2,6 +2,27 @@
 
 ***
 
+## Jul 31, 2021
+
+### Segments Added
+
+* Diffusion Limited Aggregation
+* Planetary System - 3D
+
+### Segments Updated
+
+* The M-Phone (Added MesPaint sketches)
+
+### Core Updates
+
+* Major enhancement to Search System. Added MQL search. For more on MQL search [read this](https://github.com/PremjitAdhikary/Mesmerize/wiki/Search-and-Sort).
+
+### Internal
+
+* Babylon Demo
+
+***
+
 ## Jul 1, 2021
 
 ### Bug Fixes
