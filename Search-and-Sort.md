@@ -68,9 +68,10 @@ An interpreter was written to interpret this DSL to filter the sections and come
 * expr: term ( (and | or) term )*
 * term: ( not term ) | ( ids | latest | tag | rank | month | year ) | (LPAREN expr RPAREN)
 * ids: [ ID, ID, ID ]
-* latest: latest
-* tag: tag word
-* rank: rank ( 1 | 2 | 3 | 4 )
-* month: mth ( jan | feb | ... | dec )
-* year: yr ( dddd )
+* latest: (latest)
+* tag: (tag) word
+* rank: (rank) ( 1 | 2 | 3 | 4 )
+* month: (mth) ( jan | feb | ... | dec )
+* year: (yr) ( dddd )
+Where word is any string. If a string is enclosed in quotes, the spaces in it are not ignored and the whole enclosed string is taken as one word.
 
