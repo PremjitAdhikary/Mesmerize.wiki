@@ -31,35 +31,20 @@ MQL (_Mesmerize Query Language_) is a DSL developed for this site. The _Search P
 1. MQL keywords are case-sensitive.
 2. To run MQL, the query has to be prefixed by _mql:_
 3. To search sections with specific tags, use _tag_ keyword followed by the search word. 
-
 ` mql: tag 3d `
-
 4. If it's a search phrase, surround it by quotes. 
-
 ` mql: tag "l system" `
-
 5. To search sections by rank, use _rank_ keyword followed by the value. 
-
 ` mql: rank 1 `
-
 6. To search sections by published month and year, use _mth_ and _yr_ keywords followed by value in mmm or yyyy format. 
-
 ` mql: yr 2020 `
- 
 ` mql: mth jan `
-
 7. To list out the recently worked upon sections, use _latest_ keyword. 
-
 ` mql: latest `
-
 8. In case you know the section ids that you want to list out. 
-
 ` mql: [10013, 10028] `
-
 9. Operators _and_, _or_ and _not_ enable construction of complex queries. Query to find out one of my favorite section. 
-
 ` mql: yr 2019 and not (rank 3 or rank 4) `
-
 
 #### Published Date
 
