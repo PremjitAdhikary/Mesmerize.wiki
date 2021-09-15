@@ -4,6 +4,8 @@
 
 ## Jul 31, 2021
 
+Major enhancement to Search System.
+
 ### Segments Added
 
 * Diffusion Limited Aggregation
@@ -15,7 +17,7 @@
 
 ### Core Updates
 
-* Major enhancement to Search System. Added MQL search. For more on MQL search [read this](https://github.com/PremjitAdhikary/Mesmerize/wiki/Search-and-Sort).
+* Added MQL search. For more on MQL search [read this](https://github.com/PremjitAdhikary/Mesmerize/wiki/Search-and-Sort).
 
 ### Internal
 
