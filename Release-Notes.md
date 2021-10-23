@@ -2,6 +2,23 @@
 
 ***
 
+## Oct 23, 2021
+
+### Segment Added
+
+* Autonomous Steering Agents
+
+### Segments Updated
+
+* Clock, optimized
+
+### Core Updates
+
+* Optimized _Search_. Added Result count to Home Page.
+* Added methods to Utilities
+
+***
+
 ## Jul 31, 2021
 
 Major enhancement to Search System.
