@@ -2,6 +2,14 @@
 
 ***
 
+## Oct 28, 2021
+
+### Segment Added
+
+* Diwali Special
+
+***
+
 ## Oct 23, 2021
 
 ### Segment Added
