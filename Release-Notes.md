@@ -1,5 +1,11 @@
 # History of Mesmerize
 
+## Oct 28, 2021
+
+### Segments Updated
+
+* Updated Controls and Control information in multiple sections (_Fractal Circles_, _More Fractals_, _Sierpinski Fractals_, _Fractal Trees_, _L-Systems Revisited_, _Space Colonization_, _Spirograph_, _Planetary System (2D and 3D)_, _Starfield_, _Matrix_, _Travelling Salesman Problem_, _Lorenz Systems_, _Creatures_, _Autonomous Steering Agent_, _Diwali Special_)
+
 ***
 
 ## Oct 28, 2021
