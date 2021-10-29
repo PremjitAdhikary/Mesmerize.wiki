@@ -1,6 +1,6 @@
 # History of Mesmerize
 
-## Oct 28, 2021
+## Oct 29, 2021
 
 ### Segments Updated
 
