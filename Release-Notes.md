@@ -1,5 +1,27 @@
 # History of Mesmerize
 
+## Nov 27, 2021
+
+### Segment Added
+
+* Tree Space Colonization - 3D
+
+### Segments Updated
+
+* Autonomous Steering Agents (Fixed style issue)
+* Planetary System 3d (Updated camera control info)
+
+### Core Updates
+
+* Updated _Search_. Added _internal_ search.
+* Added id generator method to Utilities.
+
+### Internal
+
+* Octree Visualization
+
+***
+
 ## Oct 29, 2021
 
 ### Segments Updated
