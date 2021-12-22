@@ -56,10 +56,10 @@ This is the date the section was first published. The development on the section
 
 
 Ranks assigned to every section based on authors whims.
-* A big project developed from scratch. Awesome in all ways.
-* A medium project developed from scratch. Usually very good to look at.
-* A small project developed from scratch, ok to look at. Or a medium to big good to look at project, inspired from somewhere/someone.
-* Everything else.
+* Rank 1 section: A big project developed from scratch. Awesome in all ways.
+* Rank 2 section: A medium project developed from scratch. Usually very good to look at.
+* Rank 3 section: A small project developed from scratch, ok to look at. Or a medium to big good to look at project, inspired from somewhere/someone.
+* Rank 4 section: Everything else.
 
 
 #### Tag
@@ -81,5 +81,5 @@ An interpreter was written to interpret this DSL to filter the sections and come
 * month: (mth) ( jan | feb | ... | dec )
 * year: (yr) ( dddd )
 
-Where word is any string. If a string is enclosed in quotes, the spaces in it are not ignored and the whole enclosed string is taken as one word.
+Where _word_ is any string. If a string is enclosed in quotes, the spaces in it are not ignored and the whole enclosed string is taken as one word.
 
