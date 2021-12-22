@@ -1,4 +1,4 @@
-## Ideas to implement in future sections
+## Ideas to implement in future segments
 
 1. ~~Fractal Hands: Like the one in Dr Strange.~~
 2. ~~Rorschach: Inspired from Watchmen.~~
