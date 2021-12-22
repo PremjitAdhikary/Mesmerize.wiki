@@ -80,5 +80,6 @@ An interpreter was written to interpret this DSL to filter the sections and come
 * rank: (rank) ( 1 | 2 | 3 | 4 )
 * month: (mth) ( jan | feb | ... | dec )
 * year: (yr) ( dddd )
+
 Where word is any string. If a string is enclosed in quotes, the spaces in it are not ignored and the whole enclosed string is taken as one word.
 
