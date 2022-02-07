@@ -26,3 +26,6 @@
 24. Flocking Simulation. (with fishes?)
 25. ~~Diwali - fireworks bg ... selectable crackers to burst.~~
 26. Graph DB sim.
+27. Slider Puzzle Game.
+28. Color Game, break picture into pieces, color individual pieces.
+29. Ice Hockey Game.
