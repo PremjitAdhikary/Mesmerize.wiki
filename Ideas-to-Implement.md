@@ -23,9 +23,9 @@
 21. ~~Tree Space Colonization 3D.~~
 22. Maze Generator + Path Finding ... A*. Based on [this video](https://www.youtube.com/watch?v=msttfIHHkak).
 23. Smart Rockets. (Bees for hive?)
-24. Flocking Simulation. (with fishes?)
+24. ~~Flocking Simulation. (with fishes?)~~
 25. ~~Diwali - fireworks bg ... selectable crackers to burst.~~
 26. Graph DB sim.
-27. Slider Puzzle Game.
+27. ~~Slider Puzzle Game.~~
 28. Color Game, break picture into pieces, color individual pieces.
 29. Ice Hockey Game.
