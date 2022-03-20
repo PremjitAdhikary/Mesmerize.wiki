@@ -1,5 +1,25 @@
 # History of Mesmerize
 
+
+## Mar 20, 2022
+
+### Segments Added
+
+* Sliding Puzzle
+* Aquarium
+* Logo Interpreter
+* Another Holi Special
+
+### Core Updates
+
+* Cleaned up Search code a bit.
+
+### Bug Fixes
+
+* Fixed bugs in few steering strategies in _Autonomous Steering Agents_ segment.
+
+***
+
 ## Dec 25, 2021
 
 ### Segments Added
@@ -200,7 +220,7 @@ Added the first Game on this site
 * Tron Cycle (One of my favorites... Game Modes: vs One, vs Many ... 3 levels of difficulties)
 * Holi Special (One of my daughters favorites)
 
-## Bug Fixes
+### Bug Fixes
 
 * Minor fix in _Intelligence Question_
 
