@@ -1,5 +1,17 @@
 # History of Mesmerize
 
+## Mar 23, 2022
+
+### Segment Updated
+
+* Another Holi Special (Added new Pedestrian, added scoring)
+
+### Core Updates
+
+* Updated _Search Presets_.
+
+***
+
 
 ## Mar 20, 2022
 
