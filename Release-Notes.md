@@ -1,5 +1,36 @@
 # History of Mesmerize
 
+
+## Feb 6, 2023
+
+### Segment Added
+
+* VS 50 - One of my favorites and the most complex segment yet
+
+### Segments Updated
+
+* Logo Interpreter (added snippets to render letters in Logo)
+
+### Core Updates
+
+* Added session handling for search and sort order
+* Added fadeImage() which takes in an image and fades it to Utilities
+
+### Bug Fixes
+
+* Tabbed-Pane was not being rendered correctly
+
+### Internal
+
+* VS 50 Demo - Environment
+* VS 50 Demo - Speed Lines
+* VS 50 Demo - Character Animation
+* VS 50 - Calculator
+
+
+***
+
+
 ## Mar 23, 2022
 
 ### Segment Updated
