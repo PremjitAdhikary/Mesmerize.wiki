@@ -1,5 +1,17 @@
 # History of Mesmerize
 
+***
+
+
+## Feb 12, 2023
+
+### Segments Updated
+
+* VS 50 (added reference to PaintTnBits)
+
+
+***
+
 
 ## Feb 6, 2023
 
