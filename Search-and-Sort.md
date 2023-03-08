@@ -2,6 +2,16 @@
 
 The Home page has means to filter and arrange the segment cards. This is achieved by searching and sorting using the given controls.
 
+On this page:
+* [Sort](#sort)
+* [Search](#search)
+  * [Free Text Search](#free-text-search)
+  * [Search using MQL](#search-using-mql)
+  * [Published Date](#published-date)
+  * [Rank](#rank)
+  * [Tag](#tag)
+  * [Interpreting MQL](#interpreting-mql)
+
 
 ## Sort
 
