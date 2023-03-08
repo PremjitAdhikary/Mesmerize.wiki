@@ -1,3 +1,5 @@
+# How is Search and Sort implemented in Mesmerize
+
 The Home page has means to filter and arrange the segment cards. This is achieved by searching and sorting using the given controls.
 
 
