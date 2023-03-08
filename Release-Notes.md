@@ -3,11 +3,29 @@
 ***
 
 
+## Mar 8, 2023
+
+Major enhancement to Recommendation System.
+
+### Pages Updated
+
+* Another Holi Special (fixed a bug where mouse click outside canvas caused balloon release)
+
+### Core Updates
+
+* Recommendation System enhanced to give better results. [Read this](https://github.com/PremjitAdhikary/Mesmerize/wiki/Recommendation-System)
+* _Similar Pages_ updated to show reasons for recommendations.
+* Pages and Search Engine updated to work with weighted tags.
+
+
+***
+
+
 ## Feb 12, 2023
 
-### Segments Updated
+### Pages Updated
 
-* VS 50 (added reference to PaintTnBits)
+* VS 50 (added reference to PainttInBits)
 
 
 ***
@@ -15,11 +33,11 @@
 
 ## Feb 6, 2023
 
-### Segment Added
+### Page Added
 
-* VS 50 - One of my favorites and the most complex segment yet
+* VS 50 - One of my favorites and the most complex page yet
 
-### Segments Updated
+### Pages Updated
 
 * Logo Interpreter (added snippets to render letters in Logo)
 
@@ -45,7 +63,7 @@
 
 ## Mar 23, 2022
 
-### Segment Updated
+### Page Updated
 
 * Another Holi Special (Added new Pedestrian, added scoring)
 
@@ -58,7 +76,7 @@
 
 ## Mar 20, 2022
 
-### Segments Added
+### Pages Added
 
 * Sliding Puzzle
 * Aquarium
@@ -71,13 +89,13 @@
 
 ### Bug Fixes
 
-* Fixed bugs in few steering strategies in _Autonomous Steering Agents_ segment.
+* Fixed bugs in few steering strategies in _Autonomous Steering Agents_ page.
 
 ***
 
 ## Dec 25, 2021
 
-### Segments Added
+### Pages Added
 
 * Air Base B (One of my favorites...)
 * Sudoku Solver
@@ -91,11 +109,11 @@
 
 ## Nov 27, 2021
 
-### Segment Added
+### Page Added
 
 * Tree Space Colonization - 3D
 
-### Segments Updated
+### Pages Updated
 
 * Autonomous Steering Agents (Fixed style issue)
 * Planetary System 3d (Updated camera control info)
@@ -113,15 +131,15 @@
 
 ## Oct 29, 2021
 
-### Segments Updated
+### Pages Updated
 
-* Updated Controls and Control information in multiple segments (_Fractal Circles_, _More Fractals_, _Sierpinski Fractals_, _Fractal Trees_, _L-Systems Revisited_, _Space Colonization_, _Spirograph_, _Planetary System (2D and 3D)_, _Starfield_, _Matrix_, _Travelling Salesman Problem_, _Lorenz Systems_, _Creatures_, _Autonomous Steering Agent_, _Diwali Special_)
+* Updated Controls and Control information in multiple pages (_Fractal Circles_, _More Fractals_, _Sierpinski Fractals_, _Fractal Trees_, _L-Systems Revisited_, _Space Colonization_, _Spirograph_, _Planetary System (2D and 3D)_, _Starfield_, _Matrix_, _Travelling Salesman Problem_, _Lorenz Systems_, _Creatures_, _Autonomous Steering Agent_, _Diwali Special_)
 
 ***
 
 ## Oct 28, 2021
 
-### Segment Added
+### Page Added
 
 * Diwali Special
 
@@ -129,11 +147,11 @@
 
 ## Oct 23, 2021
 
-### Segment Added
+### Page Added
 
 * Autonomous Steering Agents
 
-### Segments Updated
+### Pages Updated
 
 * Clock, optimized
 
@@ -148,12 +166,12 @@
 
 Major enhancement to Search System.
 
-### Segments Added
+### Pages Added
 
 * Diffusion Limited Aggregation
 * Planetary System - 3D
 
-### Segments Updated
+### Pages Updated
 
 * The M-Phone (Added MesPaint sketches)
 
@@ -180,7 +198,7 @@ Major enhancement to Search System.
 
 Major update ... added M-Phone
 
-### Segments Added
+### Pages Added
 
 * The M-Phone (Basically demonstration of phone)
 * L-Systems Revisited
@@ -201,7 +219,7 @@ Major update ... added M-Phone
 
 ## May 29, 2021
 
-### Segments Updated
+### Pages Updated
 
 * _Fourier Series_, _More Fractals_, _Sierpinski Fractals_ and _Sort Visualization_ enhanced with tabbed-pane.
 
@@ -222,7 +240,7 @@ Major update ... added M-Phone
 
 ## May 22, 2021
 
-### Segments Updated
+### Pages Updated
 
 * Special Effects (Added Cloud Effects)
 
@@ -236,12 +254,12 @@ Major update ... added M-Phone
 
 ## May 16, 2021
 
-### Segments Added
+### Pages Added
 
 * Mandelbrot Set
 * Lorenz System
 
-### Segments Updated
+### Pages Updated
 
 * Fractal Trees (Added Phyllotaxis)
 * Rose (Enhanced with tabbed-pane)
@@ -258,7 +276,7 @@ Major update ... added M-Phone
 
 This was more like an expansion to the existing game
 
-### Segments Updated
+### Pages Updated
 
 * Tron Cycle (Added new Game Modes: Phaser Cycle, vs Rinzler; Choice of Control Setting: Top Down, Rider; Player can now Pause/Un-pause the Game by pressing ENTER key, Added Background Music during games; Help page elaborated)
 
@@ -270,7 +288,7 @@ This was more like an expansion to the existing game
 
 Added the first Game on this site
 
-### Segments Added
+### Pages Added
 
 * Tron Cycle (One of my favorites... Game Modes: vs One, vs Many ... 3 levels of difficulties)
 * Holi Special (One of my daughters favorites)
@@ -284,11 +302,11 @@ Added the first Game on this site
 
 ## Mar 24, 2021
 
-### Segments Added
+### Pages Added
 
 * Intelligence Question?
 
-### Segments Updated
+### Pages Updated
 
 * Sort Visualization (Added color disk visualizations)
 
@@ -302,7 +320,7 @@ Added the first Game on this site
 
 ## Dec 6, 2020
 
-### Segments Added
+### Pages Added
 
 * Travelling Salesman Problem (Brute Force, Held Karp, Nearest Neighbor, Repetitive Nearest Neighbor, Cheapest Link, Genetic Algorithm)
 
@@ -311,7 +329,7 @@ Added the first Game on this site
 
 ## Nov 19, 2020
 
-### Segments Updated
+### Pages Updated
 
 * Sort Visualization (Added Merge Sort)
 
@@ -321,11 +339,11 @@ Added the first Game on this site
 
 ## Nov 16, 2020
 
-### Segments Added
+### Pages Added
 
 * Electronic Life (Another one of my favorites)
 
-### Segments Updated
+### Pages Updated
 
 * Creatures (Added Finned One)
 
@@ -334,7 +352,7 @@ Added the first Game on this site
 
 ## Oct 18, 2020
 
-### Segments Updated
+### Pages Updated
 
 * Creatures (Added Walker)
 
@@ -343,7 +361,7 @@ Added the first Game on this site
 
 ## Oct 16, 2020
 
-### Segments Added
+### Pages Added
 
 * Special Effects (Added Ripple and Fire Effects)
 
@@ -359,16 +377,16 @@ Added the first Game on this site
 
 ### Core Updates
 
-* Updated _Card_ (made card pic clickable to navigate into segment)
+* Updated _Card_ (made card pic clickable to navigate into page)
 
 ***
 
 
 ## Jul 14, 2020
 
-### Segments Updated
+### Pages Updated
 
-* Added Meta for the segments
+* Added Meta for the pages
 
 
 ***
@@ -376,7 +394,7 @@ Added the first Game on this site
 
 ## Apr 18, 2020
 
-### Segments Added
+### Pages Added
 
 * Tree Space Colonization
 
@@ -394,7 +412,7 @@ Added the first Game on this site
 
 ## Mar 1, 2020
 
-### Segments Added
+### Pages Added
 
 * Creatures (Added Axis, Glider, Winged One, Slitherin)
 
@@ -407,7 +425,7 @@ Added the first Game on this site
 
 ## Jan 19, 2020
 
-### Segments Added
+### Pages Added
 
 * Game Of Life
 
@@ -417,7 +435,7 @@ Added the first Game on this site
 
 ## Jan 15, 2020
 
-### Segments Added
+### Pages Added
 
 * Kinematics
 * Rorschach
@@ -432,11 +450,11 @@ Added the first Game on this site
 
 ## Dec 29, 2019
 
-### Segments Added
+### Pages Added
 
 * Terrains
 
-### Segments Updated
+### Pages Updated
 
 * Clock (added Maedas's pendulum)
 
@@ -449,7 +467,7 @@ Added the first Game on this site
 
 ## Dec 22, 2019
 
-### Segments Added
+### Pages Added
 
 * Simulated Combat - One of my favorites.
 
@@ -462,7 +480,7 @@ Added the first Game on this site
 
 ## Oct 27, 2019
 
-### Segments Added
+### Pages Added
 
 * Rose
 * Fractal Hands
@@ -476,7 +494,7 @@ Added the first Game on this site
 
 ## Oct 22, 2019
 
-### Segments Updated
+### Pages Updated
 
 * Fractal Tree (Added Pythagoran Tree)
 * Sierpinski Fractals (Added Sierpinski N-Gons and Sierpinski N-Flakes)
@@ -491,35 +509,35 @@ Added the first Game on this site
 
 ## Oct 20, 2019
 
-### Segments Added
+### Pages Added
 
 * Sort Visualization (Added Bubble Sort, Insertion Sort, Selection Sort and Quick Sort visualizations with bars, curves and points)
 * Starfield
 * Fractal Spirograph
 * Barnsley Fern
 
-### Segments Updated
+### Pages Updated
 
 * Clock (Enhanced Digital clock by added 7-segment display)
 * Fractal Trees (Enabled adding seed angle for Binary Tree)
 
 ### Bug Fixes
 
-* Fixed bugs in _Fourier Series_, _Lissajous Curve_, _Lissajous Curve_Table_ and _Spirograph_ segments.
+* Fixed bugs in _Fourier Series_, _Lissajous Curve_, _Lissajous Curve_Table_ and _Spirograph_ pages.
 
 ***
 
 
 ## Oct 12, 2019
 
-### Segments Added
+### Pages Added
 
 * Prime Spirals - Interesting take on Prime Numbers
 * Logo
 
 ### Bug Fixes
 
-* Fixed a bug in _The Matrix_ segment
+* Fixed a bug in _The Matrix_ page
 
 
 ***
@@ -529,7 +547,7 @@ Added the first Game on this site
 
 ### Bug Fixes
 
-* Fixed a bug in _The Matrix_ segment
+* Fixed a bug in _The Matrix_ page
 
 ***
 
@@ -538,7 +556,7 @@ Added the first Game on this site
 
 First Release.
 
-### Segments Added
+### Pages Added
 
 * Clock (Added Arc clock, Bar clock, Digital Clock, Just-a-Clock, Maeda's Calendar Clock)
 * Lissajous Curve
@@ -558,7 +576,7 @@ First Release.
 * Added _SketchColor_ - Common colors and color functions
 * Added _Utilities_ - Common utilities
 * Added _event-bus_ - For events between sketch and controls
-* Added _card_ - For displaying the segments on the Home Page
+* Added _card_ - For displaying the pages on the Home Page
 * Added _radio-input_ - customized radio input with the theme
 * Added _range-input_ - customized range input with the theme
 * Added _sketch-text_ - Divides text part into Description, Sources and Similar Pages. Similar Pages is programmatically updated based on a recommendation algorithm (a simple one which calculates with respect to tags)
