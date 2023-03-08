@@ -8,4 +8,5 @@ Pages:
 * [Release Notes](https://github.com/PremjitAdhikary/Mesmerize/wiki/Release-Notes)
 * Technical
   * [Search and Sort](https://github.com/PremjitAdhikary/Mesmerize/wiki/Search-and-Sort)
+  * [Recommendation System](https://github.com/PremjitAdhikary/Mesmerize/wiki/Recommendation-System)
   * [Dependencies](https://github.com/PremjitAdhikary/Mesmerize/wiki/Dependencies)
