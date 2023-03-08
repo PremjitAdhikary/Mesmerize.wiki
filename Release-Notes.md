@@ -7,15 +7,16 @@
 
 Major enhancement to Recommendation System.
 
-### Pages Updated
-
-* Another Holi Special (fixed a bug where mouse click outside canvas caused balloon release)
-
 ### Core Updates
 
 * Recommendation System enhanced to give better results. [Read this](https://github.com/PremjitAdhikary/Mesmerize/wiki/Recommendation-System)
 * _Similar Pages_ updated to show reasons for recommendations.
 * Pages and Search Engine updated to work with weighted tags.
+* Nomenclature to identify each articles as _Pages_ and removed all references to _Segments_
+
+### Bug Fixes
+
+* In _Another Holi Special_, fixed a bug where mouse click outside canvas caused balloon release
 
 
 ***
