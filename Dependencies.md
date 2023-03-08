@@ -1,4 +1,4 @@
-## External libraries used
+# External libraries used
 
 1. [p5.js 0.10.2](https://cdn.jsdelivr.net/npm/p5@0.10.2/lib/p5.js), [p5.js 1.3.1](https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.3.1/p5.min.js)
 2. [chart.js 2.9.4](https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.min.js) in [Electronic Life](https://premjitadhikary.github.io/Mesmerize/electronic-life)
