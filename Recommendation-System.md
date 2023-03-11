@@ -14,8 +14,8 @@ On this page:
 * [Further Fine Tuning](#further-fine-tuning)
   * [Incorporating Term Frequency](#incorporating-term-frequency)
   * [Iteration 3 Explanation by Example](#iteration-3-explanation-by-example)
-* [Tag Groups](#tag-groups)
-* [The Recommendations](#the-recommendations)
+  * [Tag Groups](#tag-groups)
+  * [The Recommendations](#the-recommendations)
 
 
 ## The First Pass
