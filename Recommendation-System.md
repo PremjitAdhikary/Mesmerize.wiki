@@ -2,7 +2,7 @@
 
 Every _published_ page in Mesmerize has a **Similar Pages** section at the end. This section lists out bunch of other pages on Mesmerize which has some similarity with the current page. This section is not added, but generated.
 
-The basic idea is to add tags to each page. Then use those tags to relate to other pages. Whenever a page would be rendered, the tags corresponding to that page would be taken to query the pages collection to find other pages with those tags.
+The basic idea is to add tags to each page. Then use those tags to relate to other pages. Whenever a page would be rendered, the tags corresponding to it would be taken to query the pages collection to find others with those tags.
 
 On this page:
 
@@ -39,6 +39,8 @@ function getrecommededPages(pageToRender) {
 
 For example, in the below table, we have pages and tags corresponding to those pages:
 
+###### Table Pages and Tags
+
 |Page|Tags|
 |----|----|
 |Page-A|Tag-1, Tag-2, Tag-3|
@@ -58,7 +60,7 @@ Tag-1 is matched for Page-A, Page-B and Page-D while Tag-7 matches Page-F. Tag-2
 
 ## An Improvement
 
-While the basic idea worked, it was, well, basic at best. While the tags did fetch the similar pages, the result list was just not interesting. There was no importance attached to the result pages.
+While the basic idea worked, it was, well, basic at best. The tags did fetch the similar pages, but the result list was just not interesting. There was no importance attached to the result pages.
 
 #### Inverse Document Frequency to the rescue
 
@@ -66,7 +68,7 @@ May of 2021, I revisited the problem. I banked on _Inverse Document Frequency_.
 
 _Inverse Document Frequency_ (or IDF) is a weight to measure how commonplace a word is used. In its essence, the more frequent the word across documents, the lower its score.
 
-To adapt IDF concept for the tags, I simplified the score calculation for each tag to a function of all the tags in all all the pages to number of occurrences of that tag. In essence:
+To adapt IDF concept for the tags, I simplified the score calculation for each tag to a function of all the tags in all the pages to number of occurrences of that tag.
 ``` math
 tag_t.score = \frac{\displaystyle\sum_{i=1}^{n} count(tag_i)}{count(tag_t)} \quad \textrm{ (Equation 1)}
 ```
@@ -92,10 +94,12 @@ function getrecommededPages(pageToRender) {
 
 #### Iteration 2 Explanation by Example
 
-For example, in the table laid out in the above example, total number of tags for the 6 pages: 
+For example, in the [table](#table-pages-and-tags) laid out in the above example, total number of tags for the 6 pages: 
 `3 + 2 + 4 + 2 + 2 + 2 = 15`
 
 With the score formula (Equation 1) applied:
+
+###### Table Tag Scores
 
 |Tags|Count|Score|
 |---|---|---|
@@ -107,7 +111,7 @@ With the score formula (Equation 1) applied:
 |Tag-6|1|15/1=15|
 |Tag-7|2|15/2=7.5|
 
-With the tag scores calculated, for each page that matched one or more tags, the respective tag scores would be totaled. So if a page would have a uncommon tag, it's total score would be higher. In the above example, if Page-C is rendered, the recommendation list will hold:
+With the tag scores calculated, for each page that matched one or more tags, the respective tag scores would be totalled. So if a page would have a uncommon tag, it's total score would be higher. In the above example, if Page-C is rendered, the recommendation list will hold:
 * Page-A for matched tags Tag-1, Tag-2. Total score is (3.75 + 5 = ) 8.75
 * Page-B for matched tags Tag-1, Tag-4. Total score is (3.75 + 7.5 = ) 11.25
 * Page-D for matched tags Tag-1, Tag-2. Total score is (3.75 + 5 = ) 8.75
@@ -119,12 +123,12 @@ Sorting the list by score, the recommendation list would have:
 * Page-D
 * Page-F
 
-While all the pages have 2 two matched tags, Tag-4 is applied only to Page-B and Page-C. This gives Page-B more importance in relevance to Page-C's recommendation list.
+While all the pages have 2 two matched tags, Tag-4 is applied only to Page-B and Page-C. This gives Page-B more importance to Page-C in it's recommendation list.
 
 
 ## Further Fine Tuning
 
-While _IDF_ did promote the more important pages up the list, the top most results were not always relevant to the page in question. In the previous example, suppose Tag-2 refers to _perlin noise_. Let's also suppose that Page-A and Page-C has most of it's subject on _perlin noise_, while Page-D has very minimal part on _perlin noise_. In this case, the recommendation list for Page-C should have Page-A on the top, followed by Page-B and then Page-D.
+While _IDF_ did promote the more important pages up the list, the top most results were not always relevant to the page in question. In the previous example, suppose Tag-2 refers to _perlin noise_, and let's also suppose that Page-A and Page-C has most of it's subject on _perlin noise_, while Page-D has a minimal mention of _perlin noise_. In this case, the recommendation list for Page-C should have Page-A on the top, followed by Page-B and then Page-D.
 
 #### Incorporating Term Frequency
 
@@ -132,7 +136,7 @@ I know, I know, we already have IDF, how far can TF be? March of 2023 I put it i
 
 _Term Frequency_ (or TF) is simply the measurement of how frequently a term occurs within a document.
 
-To adapt TF concept for the tags, I added a weight element to the tags associated to the page. The IDF score (from previous section) is passed through a logarithmic function and then the multiplied to the tag weight to come up with a relevant score. Then the tag scores are totaled to come up with page score.
+To adapt TF concept for them, I added a weight element to the tags associated to each page. The IDF score (from previous section) is passed through a logarithmic function and then multiplied to the tag weight to come up with a relevant score. Then the tag scores are totalled to come up with page score.
 
 ``` math
 tag_t.score = (pageToRender.tag_t.weight + page.tag_t.weight) \times \log_{10}\Bigg(\frac{\displaystyle\sum_{i=1}^{n} count(tag_i)}{count(tag_t)}\Bigg)  \quad \textrm{ (Equation 2)}
@@ -149,6 +153,8 @@ Then the calculated scores are applied to order the query result.
 
 For example, in the below table, we have pages and tags corresponding to those pages updated with associated weights:
 
+###### Table Pages and Weighted Tags
+
 |Page|Tags|
 |----|----|
 |Page-A|Tag-1 (wt:1), Tag-2 (wt:3), Tag-3|
@@ -159,6 +165,8 @@ For example, in the below table, we have pages and tags corresponding to those p
 |Page-F|Tag-5 (wt:2), Tag-7 (wt:1)|
 
 The score formula (Equation 1) applied through logarithmic function:
+
+###### Table Weighted Tag Scores
 
 |Tags|Count|Score(log<sub>10</sub>)|
 |---|---|---|
@@ -197,7 +205,22 @@ Sorting the list by score, the recommendation list would have a much more releva
 
 With the TF-IDF (adapted for this problem) applied to the solution, I also applied tag groupings. For example, _holi_ and _diwali_ tags would be part of _festival_ tag group. So when a page is rendered which has _holi_ as a tag, the recommendation should have pages with _diwali_ tag also pushed up in the list.
 
-The way this is implemented is that all tags part of a group tag would have a parent tag to indicate its group. In the above example, both _holi_ and _diwali_ would have _festival_ as its parent tag. Any page with _holi_ tag would have _fesival_ tag added to it with a weight set to a fourth of it's child tag. This is done so that while tags belonging to a group does have some weight, the score is not skewed to far in favor of them. This becomes all the more important when tags are part of groups which are part of some bigger group. For example, _circle_ and _curve_ have _geometry_ as its parent while _geometry_ has _math_ as it's parent.
+The way this is implemented is that all tags part of a group would have a parent tag to indicate its group. In the above example, both _holi_ and _diwali_ would have _festival_ as its parent tag. Any page with _holi_ tag would have _fesival_ tag added to it with a weight. This is set to be a fourth of it's child tag weight. This is done so that while tags which belong to a group does have some weight, the score is not skewed too far in favour of them. This becomes all the more important when tags are part of groups which are part of some bigger group. For example, _circle_ and _curve_ have _geometry_ as its parent while _geometry_ has _math_ as it's parent.
+
+```mermaid
+graph TD;
+   festival-->holi
+   festival-->diwali
+   math-->geometry
+   math-->trigonometry
+   geometry-->curve
+   geometry-->circle
+   trigonometry-->wave
+   math-->pythagoras
+   math-->prime
+```
+
+But that doesn't mean that all tags will be grouped. Tags like _3d_, _game_, don't belong to any group.
 
 
 #### The Recommendations
