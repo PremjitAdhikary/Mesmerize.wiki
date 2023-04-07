@@ -12,7 +12,7 @@
 10. ~~Effects: ripples on water, fire, cloudy sky, etc~~
 11. ~~Eljs projects.~~
 12. ~~Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).~~
-13. ~~TRON bike game, have the trailing lights, random walker strategy...~~
+13. ~~TRON bike game, have the trailing lights, random walker strategy...~~ implement offensive AI (and clean up)
 14. Flame Thrower Tank game, based on Fire Effects. Based on [Pooyan](https://www.youtube.com/watch?v=HWf_MTNQ3jU)
 15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
