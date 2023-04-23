@@ -17,7 +17,7 @@
 15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
 16. ~~Add Merge Sort.~~
 17. ~~Diffusion Limited Aggregation and Brownian tree snowflake.~~
-18. Pure css animation/visualization.
+18. ~~Pure css animation/visualization.~~
 19. Evolutionary Steering Behaviors. Maybe spaceships travelling across visiting friendly and hostile planets for fuel. Or asteroids with pure fuel and contaminated fuel. Or Missile Defense System (S-400).
 20. ~~Solar System 3D.~~
 21. ~~Tree Space Colonization 3D.~~
