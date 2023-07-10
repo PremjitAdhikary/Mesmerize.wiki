@@ -3,6 +3,15 @@
 ***
 
 
+## Jul 11, 2023
+
+### Bug Fixes
+
+* Fixed a bug where description was not being rendered for internal pages
+
+***
+
+
 ## Apr 23, 2023
 
 ### Page Added
