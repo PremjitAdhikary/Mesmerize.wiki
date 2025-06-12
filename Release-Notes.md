@@ -3,6 +3,26 @@
 ***
 
 
+## Jun 08, 2025
+
+This an expansion to the existing game
+
+### Page Updated
+
+* Battle Ships (added Salvo variation)
+
+***
+
+
+## Jun 07, 2025
+
+### Page Added
+
+* Battle Ships
+
+***
+
+
 ## Jul 11, 2023
 
 ### Bug Fixes
@@ -14,20 +34,19 @@
 
 ## Apr 23, 2023
 
-### Page Added
+### Pages Added
 
 * Matrix City
 * Ascii Galaxian
 
-### Pages Updated
+### Page Updated
 
 * Tron (some code cleanup)
 
-Major enhancement to Recommendation System.
-
 ### Core Updates
 
-* Uptilities APIs updated
+* Major enhancement to Recommendation System.
+* Utilities APIs updated
 
 
 ***
@@ -54,7 +73,7 @@ Major enhancement to Recommendation System.
 
 ## Feb 12, 2023
 
-### Pages Updated
+### Page Updated
 
 * VS 50 (added reference to PainttInBits)
 
@@ -66,9 +85,9 @@ Major enhancement to Recommendation System.
 
 ### Page Added
 
-* VS 50 - One of my favorites and the most complex page yet
+* VS 50 - One of my favorites and the most complex game published on Mesmerize as of yet
 
-### Pages Updated
+### Page Updated
 
 * Logo Interpreter (added snippets to render letters in Logo)
 
@@ -182,9 +201,9 @@ Major enhancement to Recommendation System.
 
 * Autonomous Steering Agents
 
-### Pages Updated
+### Page Updated
 
-* Clock, optimized
+* Clock (optimized)
 
 ### Core Updates
 
@@ -202,7 +221,7 @@ Major enhancement to Search System.
 * Diffusion Limited Aggregation
 * Planetary System - 3D
 
-### Pages Updated
+### Page Updated
 
 * The M-Phone (Added MesPaint sketches)
 
@@ -252,7 +271,7 @@ Major update ... added M-Phone
 
 ### Pages Updated
 
-* _Fourier Series_, _More Fractals_, _Sierpinski Fractals_ and _Sort Visualization_ enhanced with tabbed-pane.
+* Multiple pages enhanced with tabbed-pane (_Fourier Series_, _More Fractals_, _Sierpinski Fractals_, _Sort Visualization_).
 
 ### Core Updates
 
@@ -271,7 +290,7 @@ Major update ... added M-Phone
 
 ## May 22, 2021
 
-### Pages Updated
+### Page Updated
 
 * Special Effects (Added Cloud Effects)
 
@@ -307,7 +326,7 @@ Major update ... added M-Phone
 
 This was more like an expansion to the existing game
 
-### Pages Updated
+### Page Updated
 
 * Tron Cycle (Added new Game Modes: Phaser Cycle, vs Rinzler; Choice of Control Setting: Top Down, Rider; Player can now Pause/Un-pause the Game by pressing ENTER key, Added Background Music during games; Help page elaborated)
 
@@ -322,7 +341,7 @@ Added the first Game on this site
 ### Pages Added
 
 * Tron Cycle (One of my favorites... Game Modes: vs One, vs Many ... 3 levels of difficulties)
-* Holi Special (One of my daughters favorites)
+* Holi Special (One of my daughter's favorites)
 
 ### Bug Fixes
 
@@ -333,11 +352,11 @@ Added the first Game on this site
 
 ## Mar 24, 2021
 
-### Pages Added
+### Page Added
 
 * Intelligence Question?
 
-### Pages Updated
+### Page Updated
 
 * Sort Visualization (Added color disk visualizations)
 
@@ -351,7 +370,7 @@ Added the first Game on this site
 
 ## Dec 6, 2020
 
-### Pages Added
+### Page Added
 
 * Travelling Salesman Problem (Brute Force, Held Karp, Nearest Neighbor, Repetitive Nearest Neighbor, Cheapest Link, Genetic Algorithm)
 
@@ -360,7 +379,7 @@ Added the first Game on this site
 
 ## Nov 19, 2020
 
-### Pages Updated
+### Page Updated
 
 * Sort Visualization (Added Merge Sort)
 
@@ -370,11 +389,11 @@ Added the first Game on this site
 
 ## Nov 16, 2020
 
-### Pages Added
+### Page Added
 
 * Electronic Life (Another one of my favorites)
 
-### Pages Updated
+### Page Updated
 
 * Creatures (Added Finned One)
 
@@ -383,7 +402,7 @@ Added the first Game on this site
 
 ## Oct 18, 2020
 
-### Pages Updated
+### Page Updated
 
 * Creatures (Added Walker)
 
@@ -392,7 +411,7 @@ Added the first Game on this site
 
 ## Oct 16, 2020
 
-### Pages Added
+### Page Added
 
 * Special Effects (Added Ripple and Fire Effects)
 
@@ -417,7 +436,7 @@ Added the first Game on this site
 
 ### Pages Updated
 
-* Added Meta for the pages
+* Added Meta for all the pages
 
 
 ***
@@ -425,7 +444,7 @@ Added the first Game on this site
 
 ## Apr 18, 2020
 
-### Pages Added
+### Page Added
 
 * Tree Space Colonization
 
@@ -443,7 +462,7 @@ Added the first Game on this site
 
 ## Mar 1, 2020
 
-### Pages Added
+### Page Added
 
 * Creatures (Added Axis, Glider, Winged One, Slitherin)
 
@@ -456,7 +475,7 @@ Added the first Game on this site
 
 ## Jan 19, 2020
 
-### Pages Added
+### Page Added
 
 * Game Of Life
 
@@ -466,7 +485,7 @@ Added the first Game on this site
 
 ## Jan 15, 2020
 
-### Pages Added
+### Page Added
 
 * Kinematics
 * Rorschach
@@ -481,11 +500,11 @@ Added the first Game on this site
 
 ## Dec 29, 2019
 
-### Pages Added
+### Page Added
 
 * Terrains
 
-### Pages Updated
+### Page Updated
 
 * Clock (added Maedas's pendulum)
 
@@ -498,7 +517,7 @@ Added the first Game on this site
 
 ## Dec 22, 2019
 
-### Pages Added
+### Page Added
 
 * Simulated Combat - One of my favorites.
 
