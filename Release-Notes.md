@@ -1,4 +1,12 @@
 # History of Mesmerize
+***
+
+
+## Jun 17, 2025
+
+### Page Updated
+
+* The M-Phone (NM-Quotes app pointed to Working APIs)
 
 ***
 
