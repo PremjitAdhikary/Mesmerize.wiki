@@ -1,4 +1,23 @@
 # History of Mesmerize
+
+***
+
+
+## Sep 16, 2025
+
+### Bug Fixes
+
+* Fixed social tags in _Camels and Bananas_
+
+***
+
+
+## Sep 15, 2025
+
+### Page Added
+
+* Camels and Bananas
+
 ***
 
 
