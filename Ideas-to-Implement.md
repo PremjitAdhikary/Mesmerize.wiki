@@ -31,3 +31,4 @@
 29. Ice Hockey Game.
 30. Effects: fluid simulation.
 31. Magnet Chess game: Attraction, range, mass. How will this be a single player vs compu game?
+32. n-body graphics based on [this page](https://personalpages.manchester.ac.uk/staff/j.montaldi/Choreographies/)
