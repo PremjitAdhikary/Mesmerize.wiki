@@ -3,6 +3,37 @@
 ***
 
 
+## Aug 9, 2026
+
+### Page Added
+
+* Bee Smart
+
+### Pages Updated
+
+* Logo Interpreter (code cleanup)
+* Sliding Puzzle (added control info)
+* Diwali Special (added control info)
+* Planetary System - 3D (added control info)
+* Holi Special (added control info)
+* Travelling Salesman Problem (code cleanup, algorithm optimised)
+* Special Effects (added control info)
+* Tree Space Colonization (added control info)
+* Creatures (added control info)
+* Fourier Series (code optimised)
+
+### Core Updates
+
+* _pages_ - date formatter added
+
+### Bug Fixes
+
+* In _Lorenz System_, axes initiation bug fixed
+* In _Octree Visualization_, _Planetary System - 3D_ and _Tree Space Colonization - 3D_, fixed bug with respect to babylon js new version.
+
+***
+
+
 ## Jul 14, 2026
 
 ### Page Added
