@@ -14,7 +14,7 @@
 12. ~~Location based services. QuadTree + Fractals + SegmentTree. Based on [this video](https://www.youtube.com/watch?v=OcUKFIjhKu0).~~
 13. ~~TRON bike game, have the trailing lights, random walker strategy...~~ implement offensive AI (and clean up)
 14. Flame Thrower Tank game, based on Fire Effects. Based on [Pooyan](https://www.youtube.com/watch?v=HWf_MTNQ3jU)
-15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense?
+15. ~~Travelling Salesman~~ etc. Later maybe an AI trying to go through tower defense? Add Ant Colony Optimisation
 16. ~~Add Merge Sort.~~
 17. ~~Diffusion Limited Aggregation and Brownian tree snowflake.~~
 18. ~~Pure css animation/visualization.~~
@@ -22,7 +22,7 @@
 20. ~~Solar System 3D.~~
 21. ~~Tree Space Colonization 3D.~~
 22. Maze Generator + Path Finding ... A*. Based on [this video](https://www.youtube.com/watch?v=msttfIHHkak).
-23. Smart Rockets. (Bees for hive?)
+23. ~~Smart Rockets. (Bees for hive?)~~ Add Ant Colony Optimisation
 24. ~~Flocking Simulation. (with fishes?)~~
 25. ~~Diwali - fireworks bg ... selectable crackers to burst.~~
 26. Graph DB sim.
@@ -32,3 +32,4 @@
 30. Effects: fluid simulation.
 31. Magnet Chess game: Attraction, range, mass. How will this be a single player vs compu game?
 32. n-body graphics based on [this page](https://personalpages.manchester.ac.uk/staff/j.montaldi/Choreographies/)
+33. All tags DB visualisation, tags to pages relationship visualisation
